@@ -122,3 +122,6 @@ img { max-width: 100%; }
   .info-grid { gap: 8px; }
   .info-grid div { padding: 11px; overflow-wrap: anywhere; }
 }
+@media(max-width:700px){
+  .menu-btn {margin-left: auto;}
+}
